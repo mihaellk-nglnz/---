@@ -18,7 +18,7 @@ import sys
 sys.setrecursionlimit(10000)
 import telebot
 
-TOKEN = "8535614557:AAGJjb-6zEhgjSiCCs69F8svjBMuhlrZVgQ"
+TOKEN = ""
 bot = telebot.TeleBot(TOKEN)
 
 
@@ -830,4 +830,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
